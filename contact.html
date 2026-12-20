@@ -4,7 +4,7 @@
 	<title>Book an Engineer | Gas Direct Service Limited - Greater London</title>
 	<meta charset="utf-8" />
 	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-	<meta name="description" content="Book a Gas Safe registered heating engineer in Greater London. Same-day call outs from £75 + VAT, combi boiler swaps from £2,000. Call Mr Shakeeb today." />
+	<meta name="description" content="Book a Gas Safe registered heating engineer in Greater London. Call outs from £75 + VAT, combi boiler swaps from £2,000 with 5-year warranty. Call Mr Shakeeb today." />
 	<link rel="stylesheet" href="assets/css/main.css" />
 </head>
 <body class="is-preload">
@@ -37,7 +37,7 @@
 			<header>
 				<h1>BOOK AN ENGINEER</h1>
 				<p>Fast Response • Upfront Pricing • Gas Safe Registered</p>
-				<p>No heating or hot water right now? Call <strong>Mr Shakeeb</strong> directly for urgent attendance, or fill out the booking form below for a fast quote.</p>
+				<p>No heating or hot water right now? Call <strong>Mr Shakeeb</strong> directly for urgent attendance, or fill out the quick booking form below.</p>
 				<ul class="actions">
 					<li><a href="tel:07983683789" class="button primary icon solid fa-phone">Call 07983 683789</a></li>
 					<li><a href="https://wa.me" target="_blank" class="button icon brands fa-whatsapp">WhatsApp Photo</a></li>
@@ -50,23 +50,72 @@
 				<span class="image fill" data-position="center"><img src="images/pic01.jpg" alt="Book a Gas Safe Engineer in London" /></span>
 			</div>
 		</section>
-
-		<!-- Section 1: Online Booking Form & Contact Details -->
+		<!-- Section 1: Online Booking Form -->
 		<section id="first">
 			<header>
 				<h2>ONLINE BOOKING</h2>
 			</header>
 			<div class="content">
-				<p><strong>Tell us what you need</strong> (boiler repair, annual service, landlord CP12 certificate, Powerflush, or new combi swap) and we will confirm your appointment promptly.</p>
-				
+				<p><strong>Complete the quick form below</strong> and Mr Shakeeb will call or WhatsApp you shortly to confirm your appointment.</p>
+
 				<ul class="alt">
 					<li><strong>Emergency &amp; Standard Call Out:</strong> From £75 + VAT</li>
 					<li><strong>Combi Boiler Swap:</strong> From £2,000 (boiler, Powerflush, materials, labour &amp; 5-year warranty)</li>
 					<li><strong>System Powerflushing:</strong> From £400 | <strong>Gas Cooker / Hob Install:</strong> From £120</li>
 				</ul>
 
-				<iframe src="https://google.com" width="640" height="1100" frameborder="0" marginheight="0" marginwidth="0" style="width:100%;max-width:640px;">Loading…</iframe>
+				<form id="bookingForm">
+					<!-- Secret Token (must match SECRET_TOKEN in Google Apps Script) -->
+					<input type="hidden" name="token" value="GD_Shakeeb_2026_Secure99" />
+
+					<!-- Invisible Honeypot Trap for Spam Bots -->
+					<div style="display:none;" aria-hidden="true">
+						<label for="website_url">Leave this blank</label>
+						<input type="text" name="website_url" id="website_url" tabindex="-1" autocomplete="off" />
+					</div>
+
+					<div class="fields">
+						<div class="field half">
+							<label for="name">Full Name *</label>
+							<input type="text" name="name" id="name" placeholder="e.g. John Smith" required />
+						</div>
+						<div class="field half">
+							<label for="phone">Phone / WhatsApp Number *</label>
+							<input type="tel" name="phone" id="phone" placeholder="e.g. 07983 683789" required />
+						</div>
+						<div class="field half">
+							<label for="postcode">London Postcode *</label>
+							<input type="text" name="postcode" id="postcode" placeholder="e.g. NW9 5FN" required />
+						</div>
+						<div class="field half">
+							<label for="service">Service Needed *</label>
+							<select name="service" id="service" required>
+								<option value="">-- Select a Service --</option>
+								<option value="Boiler Repair (Call out from £75 + VAT)">Boiler Repair (Call out from £75 + VAT)</option>
+								<option value="Combi Boiler Swap (From £2,000)">Combi Boiler Swap (From £2,000)</option>
+								<option value="Powerflushing (From £400)">Central Heating Powerflushing (From £400)</option>
+								<option value="Gas Cooker / Hob Install (From £120)">Gas Cooker / Hob Install (From £120)</option>
+								<option value="Annual Boiler Service">Annual Boiler Service</option>
+								<option value="Landlord Gas Safety Certificate (CP12)">Landlord Gas Safety Certificate (CP12)</option>
+								<option value="Other Heating / Plumbing">Other Heating / Plumbing</option>
+							</select>
+						</div>
+						<div class="field">
+							<label for="date">Preferred Day / Time</label>
+							<input type="text" name="date" id="date" placeholder="e.g. Today ASAP, or Tomorrow Morning" />
+						</div>
+						<div class="field">
+							<label for="details">Boiler Make / Fault Details</label>
+							<textarea name="details" id="details" rows="4" placeholder="Tell us about your boiler or issue..."></textarea>
+						</div>
+					</div>
+					<ul class="actions">
+						<li><button type="submit" id="submitBtn" class="button primary">Request Callback / Book</button></li>
+					</ul>
+					<p id="formMessage" style="font-weight: 600; margin-top: 1rem;"></p>
+				</form>
 			</div>
+
 			<footer>
 				<ul class="items">
 					<li>
@@ -90,20 +139,49 @@
 		<div class="copyright">&copy; 2026 Gas Direct Service Limited. All rights reserved. Greater London.</div>
 
 	</div>
-
 	<!-- Sticky Mobile Bottom Call Bar -->
 	<div class="mobile-cta-bar">
 		<a href="tel:07983683789" class="call-now">Call 07983 683789</a>
 		<a href="https://wa.me" target="_blank" class="wa-now">WhatsApp Us</a>
 	</div>
 
-	<!-- Scripts -->
+	<!-- Template Scripts -->
 	<script src="assets/js/jquery.min.js"></script>
 	<script src="assets/js/jquery.scrolly.min.js"></script>
 	<script src="assets/js/browser.min.js"></script>
 	<script src="assets/js/breakpoints.min.js"></script>
 	<script src="assets/js/util.js"></script>
 	<script src="assets/js/main.js"></script>
+
+	<!-- Google Sheets Form Submission Script -->
+	<script>
+		const scriptURL = 'https://script.google.com/macros/s/AKfycby6Juu7646FMuCe1sJ2rRdM0d6ILlcs9SOsyrHm8zs6Ja6kNgcd-gDsGTivYhr2ovP0/exec';
+		const form = document.getElementById('bookingForm');
+		const submitBtn = document.getElementById('submitBtn');
+		const formMessage = document.getElementById('formMessage');
+
+		form.addEventListener('submit', e => {
+			e.preventDefault();
+			submitBtn.disabled = true;
+			submitBtn.textContent = 'Sending...';
+			formMessage.textContent = '';
+
+			fetch(scriptURL, { method: 'POST', body: new FormData(form) })
+				.then(response => {
+					formMessage.style.color = '#1b8a6b';
+					formMessage.textContent = 'Thank you! Your booking request has been received. Mr Shakeeb will call you shortly.';
+					form.reset();
+					submitBtn.disabled = false;
+					submitBtn.textContent = 'Request Callback / Book';
+				})
+				.catch(error => {
+					formMessage.style.color = '#d93025';
+					formMessage.textContent = 'Something went wrong. Please call or WhatsApp 07983 683789 directly.';
+					submitBtn.disabled = false;
+					submitBtn.textContent = 'Request Callback / Book';
+				});
+		});
+	</script>
 
 </body>
 </html>
