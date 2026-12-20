@@ -4618,3 +4618,19 @@ input, select, textarea {
 #wrapper > section.intro > header h1:after {
 	display: none !important;
 }
+
+
+
+
+
+
+
+
+
+
+/* Show Hero Text & Logo Immediately Without Preload Delay */
+body.is-preload #wrapper > section.intro > header,
+body.is-preload #wrapper > section.intro > .content {
+	opacity: 1 !important;
+	transform: none !important;
+}
