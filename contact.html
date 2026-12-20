@@ -177,7 +177,7 @@
 			fetch(scriptURL, { method: 'POST', body: new FormData(form) })
 				.then(response => {
 					formMessage.style.color = '#1b8a6b';
-					formMessage.textContent = 'Thank you! Your booking request has been received. Shak will call you shortly.';
+					formMessage.textContent = 'Thank you! Your booking request has been received. Our team will call you shortly.';
 					form.reset();
 					submitBtn.disabled = false;
 					submitBtn.textContent = 'Request Callback / Book';

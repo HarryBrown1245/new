@@ -1,5 +1,4 @@
 @import url(fontawesome-all.min.css);
-@import url("https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,600,700,300i,600i,700i|Raleway:600,800");
 
 /*
 	Paradigm Shift by HTML5 UP
@@ -4754,4 +4753,93 @@ ul.feature-icons li:before {
 .mobile-cta-bar .wa-now {
 	background: #0b2c59 !important;
 	color: #ffffff !important;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+   LARGER & BOLDER READABILITY UPGRADE
+   Paste at the very bottom of assets/css/main.css
+   ========================================================== */
+
+/* 1. Make all body paragraphs, lists, quotes & form text larger and bolder */
+body,
+p,
+li,
+blockquote,
+td,
+th,
+a,
+input,
+select,
+textarea {
+	font-size: 1.12rem !important;
+	font-weight: 600 !important;
+	line-height: 1.85;
+}
+
+/* 2. Make emphasized words & headings extra bold */
+strong,
+b,
+h1,
+h2,
+h3,
+h4,
+label {
+	font-weight: 800 !important;
+}
+
+/* 3. Scale up headings slightly so hierarchy stays clear */
+h2 {
+	font-size: 1.45rem !important;
+}
+
+h3 {
+	font-size: 1.05rem !important;
+}
+
+/* 4. Keep top navigation & buttons crisp and properly sized */
+.main-nav a {
+	font-size: 0.78rem !important;
+	font-weight: 800 !important;
+}
+
+.button,
+button,
+input[type="submit"] {
+	font-size: 0.72rem !important;
+	font-weight: 800 !important;
+}
+
+/* 5. Mobile adjustment so larger text doesn't crowd small screens */
+@media screen and (max-width: 736px) {
+	body,
+	p,
+	li,
+	blockquote,
+	td,
+	th,
+	input,
+	select,
+	textarea {
+		font-size: 1.05rem !important;
+	}
+
+	.main-nav a {
+		font-size: 0.65rem !important;
+	}
 }
