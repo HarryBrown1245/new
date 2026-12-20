@@ -4634,3 +4634,124 @@ body.is-preload #wrapper > section.intro > .content {
 	opacity: 1 !important;
 	transform: none !important;
 }
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+   BOILER BEAR LOGO COLOUR THEME (Sky Blue, Navy & Flame Orange)
+   Paste at the very bottom of assets/css/main.css
+   ========================================================== */
+
+/* 1. Left Column Background: Boiler Bear Sky Blue (#2ea3e6) */
+#wrapper:before,
+#wrapper > section.intro,
+#wrapper > section.intro > header {
+	background-color: #2ea3e6 !important;
+}
+
+/* Keep All Left-Column Text & Headings Crisp & Readable on Sky Blue */
+#wrapper > section.intro > header h1,
+#wrapper > section.intro > header p,
+#wrapper > section.intro > header strong,
+#wrapper > section.intro > header .arrow,
+#wrapper > section.intro > header .arrow:before,
+#wrapper > section > header h2,
+#wrapper > section > header h3,
+#wrapper > section > header p,
+#wrapper > section > header strong,
+#wrapper > section > footer h3,
+#wrapper > section > footer p,
+#wrapper > section > footer a,
+#wrapper > section > footer .icons a,
+#wrapper > section > .content > section > header h3,
+#wrapper > section > .content > section > header p {
+	color: #071d3a !important;
+}
+
+/* 2. Hero Logo Border & Buttons (Dark Navy + Flame Orange) */
+#wrapper > section.intro > header img.hero-logo {
+	border: 4px solid #0b2c59 !important;
+}
+
+#wrapper > section.intro > header .button.primary,
+button.primary,
+.button.primary {
+	background-color: #0b2c59 !important;
+	color: #ffffff !important;
+	font-weight: 800;
+}
+
+#wrapper > section.intro > header .button.primary:hover,
+button.primary:hover,
+.button.primary:hover {
+	background-color: #143f7a !important;
+}
+
+#wrapper > section.intro > header .button:not(.primary) {
+	box-shadow: inset 0 0 0 2px #0b2c59 !important;
+	color: #0b2c59 !important;
+	font-weight: 700;
+}
+
+#wrapper > section.intro > header .button:not(.primary):hover {
+	background-color: rgba(11, 44, 89, 0.1) !important;
+}
+
+/* 3. Top-Right Navigation Bar (Logo Navy + Flame Orange Accents) */
+.main-nav {
+	background: rgba(11, 44, 89, 0.96) !important;
+}
+
+.main-nav a:hover,
+.main-nav a.active,
+.main-nav a.book-btn {
+	background-color: #f78f1e !important;
+	color: #071d3a !important;
+}
+
+.main-nav a.book-btn:hover {
+	background-color: #ffa640 !important;
+}
+
+.main-nav .dropdown-content {
+	background: rgba(11, 44, 89, 0.98) !important;
+}
+
+/* 4. Feature Icons, Accent Lines & Sticky Mobile Bar */
+ul.feature-icons li:before {
+	background-color: #2ea3e6 !important;
+	color: #071d3a !important;
+}
+
+#wrapper > section > header h2:after,
+#wrapper > section > .content > section > header h3:after {
+	background-color: #f78f1e !important;
+}
+
+.price-card.featured {
+	border-color: #2ea3e6 !important;
+	background: rgba(46, 163, 230, 0.08) !important;
+}
+
+.price-card.featured .badge {
+	background: #f78f1e !important;
+	color: #071d3a !important;
+}
+
+.mobile-cta-bar .call-now {
+	background: #f78f1e !important;
+	color: #071d3a !important;
+}
+
+.mobile-cta-bar .wa-now {
+	background: #0b2c59 !important;
+	color: #ffffff !important;
+}
