@@ -4392,3 +4392,229 @@ input, select, textarea {
 		font-size: 2.1rem;
 	}
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Boiler Bear Hero Logo */
+.hero-logo {
+	width: 135px;
+	height: 135px;
+	object-fit: contain;
+	background: #ffffff;
+	border-radius: 50%;
+	padding: 8px;
+	margin-bottom: 1.25rem;
+	box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+	border: 3px solid #f59e0b;
+}
+
+/* Floating Top-Left Logo Badge (Desktop) */
+.top-left-logo {
+	position: fixed;
+	top: 1.25rem;
+	left: 1.5rem;
+	z-index: 10000;
+	border-bottom: none;
+	display: block;
+}
+
+.top-left-logo img {
+	width: 58px;
+	height: 58px;
+	object-fit: contain;
+	background: #ffffff;
+	border-radius: 50%;
+	padding: 4px;
+	border: 2px solid #f59e0b;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+	transition: transform 0.2s ease;
+}
+
+.top-left-logo img:hover {
+	transform: scale(1.06);
+}
+
+/* Hide floating top-left badge on smaller screens so it doesn't crowd the mobile nav */
+@media screen and (max-width: 1152px) {
+	.top-left-logo {
+		display: none;
+	}
+	.hero-logo {
+		width: 110px;
+		height: 110px;
+		margin-top: 2.5rem;
+	}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+   BOILER BEAR LOGO STYLES (Original Mint-Teal Theme)
+   ========================================================== */
+
+/* Hero Circular Logo */
+#wrapper > section.intro > header img.hero-logo {
+	width: 135px !important;
+	height: 135px !important;
+	max-width: 135px !important;
+	display: inline-block;
+	object-fit: contain;
+	background: #ffffff;
+	border-radius: 50%;
+	padding: 8px;
+	margin-bottom: 1.25rem;
+	box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+	border: 3px solid #181c22;
+}
+
+/* Floating Top-Left Logo Badge (Desktop) */
+.top-left-logo {
+	position: fixed;
+	top: 1.25rem;
+	left: 1.5rem;
+	z-index: 10000;
+	border-bottom: none;
+	display: block;
+}
+
+.top-left-logo img {
+	width: 58px;
+	height: 58px;
+	object-fit: contain;
+	background: #ffffff;
+	border-radius: 50%;
+	padding: 4px;
+	border: 2px solid #181c22;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+	transition: transform 0.2s ease;
+}
+
+.top-left-logo img:hover {
+	transform: scale(1.06);
+}
+
+@media screen and (max-width: 1152px) {
+	.top-left-logo {
+		display: none;
+	}
+	#wrapper > section.intro > header img.hero-logo {
+		width: 110px !important;
+		height: 110px !important;
+		margin-top: 2.5rem;
+	}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+   CENTERED HERO & LARGER BOILER BEAR LOGO
+   ========================================================== */
+
+/* Center the entire left hero panel content */
+#wrapper > section.intro > header {
+	text-align: center !important;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+#wrapper > section.intro > header > * {
+	text-align: center !important;
+	margin-left: auto !important;
+	margin-right: auto !important;
+}
+
+#wrapper > section.intro > header ul.actions {
+	justify-content: center !important;
+}
+
+/* Larger, Centered Boiler Bear Hero Logo */
+#wrapper > section.intro > header img.hero-logo {
+	width: 190px !important;
+	height: 190px !important;
+	max-width: 190px !important;
+	display: block;
+	object-fit: contain;
+	background: #ffffff;
+	border-radius: 50%;
+	padding: 10px;
+	margin: 0 auto 1.5rem auto !important;
+	box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+	border: 4px solid #181c22;
+}
+
+/* Make primary call button pop on the mint background */
+#wrapper > section.intro > header .button.primary {
+	background-color: #181c22 !important;
+	color: #ffffff !important;
+}
+
+#wrapper > section.intro > header .button.primary:hover {
+	background-color: #2e3540 !important;
+}
+
+/* Mobile adjustment */
+@media screen and (max-width: 1152px) {
+	#wrapper > section.intro > header img.hero-logo {
+		width: 150px !important;
+		height: 150px !important;
+		max-width: 150px !important;
+		margin-top: 2.5rem !important;
+	}
+}
+
+/* Hide the right-aligned decorative timeline lines on the centered hero */
+#wrapper > section.intro > header:before,
+#wrapper > section.intro > header:after,
+#wrapper > section.intro > header h1:before,
+#wrapper > section.intro > header h1:after {
+	display: none !important;
+}
