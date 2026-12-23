@@ -33,6 +33,45 @@
 			<a href="contact.html" class="book-btn">Book Now</a>
 		</div>
 	</nav>
+
+
+
+	
+
+
+
+		<!-- Top-Left Special Offers Promo Card -->
+	<div id="specialOffersPopup" class="offers-popup" role="region" aria-label="Special Offers">
+		<div class="offers-header">
+			<span class="offers-badge">🔥 LIMITED OFFERS</span>
+			<button type="button" class="close-popup" id="closeOffersBtn" aria-label="Close Special Offers">&times;</button>
+		</div>
+		<div class="offers-body">
+			<ul class="offers-list">
+				<li>
+					<span class="offer-title">Combi Boiler Swap<br><small>Includes boiler &amp; 5-yr warranty</small></span>
+					<span class="offer-price">£2,000</span>
+				</li>
+				<li>
+					<span class="offer-title">System Powerflush<br><small>Starting from</small></span>
+					<span class="offer-price">£400</span>
+				</li>
+				<li>
+					<span class="offer-title">Annual Boiler Service<br><small>Starting from</small></span>
+					<span class="offer-price">£70</span>
+				</li>
+				<li>
+					<span class="offer-title">Landlord CP12 Certificate<br><small>Starting from</small></span>
+					<span class="offer-price">£70</span>
+				</li>
+			</ul>
+			<a href="#contact" class="popup-cta scrolly">Claim Offer / Book Now</a>
+		</div>
+	</div>
+
+
+
+
 	<!-- Wrapper -->
 	<div id="wrapper">
 
@@ -375,6 +414,25 @@
 		link.href = 'https://' + domain + '/' + phone;
 	});
 </script>
+
+
+
+<!-- Top-Left Special Offers Promo Card -->
+	<script>
+		const offersPopup = document.getElementById('specialOffersPopup');
+		const closeOffersBtn = document.getElementById('closeOffersBtn');
+		if (offersPopup && closeOffersBtn) {
+			closeOffersBtn.addEventListener('click', () => {
+				offersPopup.classList.add('hidden');
+			});
+			const offerCta = offersPopup.querySelector('.popup-cta');
+			if (offerCta) {
+				offerCta.addEventListener('click', () => {
+					offersPopup.classList.add('hidden');
+				});
+			}
+		}
+	</script>
 
 </body>
 </html>
