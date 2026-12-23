@@ -4862,3 +4862,530 @@ input[type="submit"] {
 	color: #555555 !important;
 	opacity: 1 !important;
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+   HIGH-CONVERSION ABOUT PAGE CARDS & WHATSAPP BUTTONS
+   Paste at the bottom of assets/css/main.css
+   ========================================================== */
+
+/* 3-Column Trust Credential Boxes */
+.trust-grid {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 1.1rem;
+	margin: 2rem 0 2.5rem 0;
+}
+
+.trust-card {
+	background: #f8fbfe;
+	border: 2px solid #2ea3e6;
+	border-radius: 0.75rem;
+	padding: 1.35rem 1rem;
+	text-align: center;
+	box-shadow: 0 6px 18px rgba(11, 44, 89, 0.08);
+	transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.trust-card:hover {
+	transform: translateY(-3px);
+	box-shadow: 0 10px 24px rgba(11, 44, 89, 0.14);
+}
+
+.trust-card .trust-icon {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 3rem;
+	height: 3rem;
+	border-radius: 50%;
+	background: #0b2c59;
+	color: #f78f1e;
+	font-size: 1.25rem;
+	margin-bottom: 0.75rem;
+}
+
+.trust-card h3 {
+	color: #071d3a !important;
+	font-size: 0.95rem !important;
+	font-weight: 800 !important;
+	line-height: 1.35 !important;
+	margin-bottom: 0.35rem !important;
+	letter-spacing: 0.05em !important;
+}
+
+.trust-card p {
+	color: #1e3a5f !important;
+	font-size: 0.85rem !important;
+	font-weight: 600 !important;
+	line-height: 1.45 !important;
+	margin: 0 !important;
+}
+
+/* Official Gas Safe Highlight Box */
+.gassafe-box {
+	background: #fff9f0;
+	border-left: 6px solid #f78f1e;
+	border-top: 1px solid rgba(247, 143, 30, 0.35);
+	border-right: 1px solid rgba(247, 143, 30, 0.35);
+	border-bottom: 1px solid rgba(247, 143, 30, 0.35);
+	border-radius: 0.5rem;
+	padding: 1.5rem;
+	margin: 2rem 0;
+}
+
+.gassafe-box h3 {
+	color: #071d3a !important;
+	margin-bottom: 0.5rem !important;
+}
+
+/* High-Visibility Big WhatsApp Button (WCAG AAA Contrast) */
+.button.whatsapp-big {
+	background-color: #25d366 !important;
+	color: #052e16 !important;
+	font-weight: 800 !important;
+	font-size: 0.85rem !important;
+	padding: 0 1.75rem !important;
+	height: auto !important;
+	min-height: 3.5rem;
+	line-height: 1.4 !important;
+	display: inline-flex !important;
+	align-items: center;
+	justify-content: center;
+	gap: 0.6rem;
+	white-space: normal !important;
+	box-shadow: 0 8px 20px rgba(37, 211, 102, 0.35);
+	border-radius: 0.5rem;
+}
+
+.button.whatsapp-big:hover {
+	background-color: #20bd5a !important;
+	color: #052e16 !important;
+	transform: translateY(-2px);
+}
+
+/* Star Review Cards */
+.review-card {
+	background: #ffffff;
+	border: 2px solid rgba(11, 44, 89, 0.12);
+	border-radius: 0.65rem;
+	padding: 1.35rem 1.5rem;
+	margin-bottom: 1.25rem;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+
+.review-card .stars {
+	color: #d97706;
+	font-size: 1.1rem;
+	letter-spacing: 0.1em;
+	margin-bottom: 0.4rem;
+}
+
+.review-card p {
+	margin-bottom: 0.6rem !important;
+	font-style: italic;
+}
+
+@media screen and (max-width: 736px) {
+	.trust-grid {
+		grid-template-columns: 1fr;
+	}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+   PRO MULTI-COLUMN DARK NAVY FOOTER (Full Width)
+   Paste at the bottom of assets/css/main.css
+   ========================================================== */
+.site-footer {
+	position: relative;
+	z-index: 100;
+	width: 100%;
+	background-color: #0b2c59;
+	color: #e2e8f0;
+	padding: 4rem 2.5rem 2.5rem 2.5rem;
+	font-size: 0.95rem !important;
+}
+
+.site-footer-inner {
+	max-width: 78rem;
+	margin: 0 auto;
+}
+
+.footer-grid {
+	display: grid;
+	grid-template-columns: 1.4fr 1fr 1fr 1.3fr;
+	gap: 2.5rem;
+	padding-bottom: 2.5rem;
+	border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.footer-brand img {
+	width: 82px;
+	height: 82px;
+	object-fit: contain;
+	background: #ffffff;
+	border-radius: 50%;
+	padding: 5px;
+	border: 3px solid #2ea3e6;
+	margin-bottom: 1rem;
+}
+
+.footer-brand p {
+	color: #cbd5e1 !important;
+	font-size: 0.92rem !important;
+	line-height: 1.65 !important;
+	margin-bottom: 1.25rem !important;
+}
+
+.footer-social {
+	display: flex;
+	gap: 0.65rem;
+	list-style: none;
+	padding: 0 !important;
+	margin: 0 !important;
+}
+
+.footer-social li {
+	padding: 0 !important;
+}
+
+.footer-social a {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 2.4rem;
+	height: 2.4rem;
+	border-radius: 0.45rem;
+	background: rgba(255, 255, 255, 0.1);
+	color: #ffffff !important;
+	border-bottom: none !important;
+	transition: background 0.2s ease, color 0.2s ease;
+}
+
+.footer-social a:hover {
+	background: #2ea3e6;
+	color: #071d3a !important;
+}
+
+.footer-col h3 {
+	color: #ffffff !important;
+	font-size: 1rem !important;
+	font-weight: 800 !important;
+	letter-spacing: 0.06em !important;
+	text-transform: uppercase;
+	margin-bottom: 1.15rem !important;
+}
+
+.footer-links {
+	list-style: none;
+	padding: 0 !important;
+	margin: 0 !important;
+}
+
+.footer-links li {
+	padding: 0 !important;
+	margin-bottom: 0.65rem;
+}
+
+.footer-links a {
+	color: #cbd5e1 !important;
+	font-size: 0.92rem !important;
+	font-weight: 600 !important;
+	border-bottom: none !important;
+	transition: color 0.2s ease;
+}
+
+.footer-links a:hover {
+	color: #2ea3e6 !important;
+}
+
+.footer-contact {
+	list-style: none;
+	padding: 0 !important;
+	margin: 0 !important;
+}
+
+.footer-contact li {
+	display: flex;
+	align-items: flex-start;
+	gap: 0.65rem;
+	padding: 0 !important;
+	margin-bottom: 0.85rem;
+	color: #cbd5e1 !important;
+	font-size: 0.92rem !important;
+	line-height: 1.5 !important;
+}
+
+.footer-contact i {
+	color: #2ea3e6;
+	margin-top: 0.25rem;
+	width: 1rem;
+	text-align: center;
+}
+
+.footer-contact a {
+	color: #ffffff !important;
+	font-size: 0.92rem !important;
+	border-bottom: none !important;
+}
+
+.footer-contact a:hover {
+	color: #2ea3e6 !important;
+}
+
+/* Areas We Cover Row */
+.footer-areas {
+	text-align: center;
+	padding: 1.75rem 0;
+	border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.footer-areas h4 {
+	color: #2ea3e6 !important;
+	font-size: 0.9rem !important;
+	font-weight: 800 !important;
+	letter-spacing: 0.1em;
+	text-transform: uppercase;
+	margin-bottom: 0.6rem !important;
+}
+
+.footer-areas p {
+	color: #e2e8f0 !important;
+	font-size: 0.9rem !important;
+	margin: 0 !important;
+}
+
+/* Bottom Legal & Copyright Bar */
+.footer-bottom {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	align-items: center;
+	gap: 1rem;
+	padding-top: 1.5rem;
+	color: #cbd5e1 !important;
+	font-size: 0.85rem !important;
+}
+
+.footer-bottom p {
+	color: #cbd5e1 !important;
+	font-size: 0.85rem !important;
+	margin: 0 !important;
+}
+
+.footer-bottom-links {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 1.5rem;
+}
+
+.footer-bottom-links a {
+	color: #cbd5e1 !important;
+	font-size: 0.85rem !important;
+	border-bottom: none !important;
+}
+
+.footer-bottom-links a:hover {
+	color: #2ea3e6 !important;
+}
+
+/* Responsive Footer Breakpoints */
+@media screen and (max-width: 980px) {
+	.footer-grid {
+		grid-template-columns: 1fr 1fr;
+	}
+}
+
+@media screen and (max-width: 600px) {
+	.site-footer {
+		padding: 3rem 1.5rem 5rem 1.5rem;
+	}
+	.footer-grid {
+		grid-template-columns: 1fr;
+		gap: 2rem;
+	}
+	.footer-bottom {
+		flex-direction: column;
+		text-align: center;
+	}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+   FOOTER FIX: Crisp White Bold Text & Clean Bottom Edge
+   Paste at the very bottom of assets/css/main.css
+   ========================================================== */
+
+/* 1. Make all bold/strong words inside the dark navy footer crisp white */
+.site-footer strong,
+.site-footer b {
+	color: #ffffff !important;
+}
+
+/* 2. Match body background to footer navy so no blue/white strip peeks out below */
+html,
+body {
+	background-color: #0b2c59 !important;
+}
+
+/* Keep the right-hand content column above the footer clean white */
+#wrapper {
+	background-color: #ffffff;
+}
+
+
+
+
+
+
+/* Remove any white gap underneath the dark navy footer */
+html,
+body {
+	margin: 0 !important;
+	padding-bottom: 0 !important;
+	background-color: #0b2c59 !important;
+}
+
+#wrapper {
+	padding-bottom: 0 !important;
+	margin-bottom: 0 !important;
+}
+
+.site-footer {
+	margin-bottom: 0 !important;
+}
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+   TERMS & PRIVACY PAGE FIX: Top Spacing & Sky-Blue Left Panel
+   Paste at the very bottom of assets/css/main.css
+   ========================================================== */
+
+/* 1. Push first section below the fixed top-right navigation bar */
+#wrapper > section:first-child {
+	padding-top: 6.5rem !important;
+}
+
+/* Keep the full-screen intro hero flush at the top on pages that have one */
+#wrapper > section.intro:first-child {
+	padding-top: 0 !important;
+}
+
+/* 2. Restore the sky-blue left sidebar (#wrapper:before) with crisp white right content */
+#wrapper {
+	background-color: transparent !important;
+}
+
+#wrapper > section > .content {
+	background-color: #ffffff !important;
+}
+
+
+
+
+/* Bring the sky-blue left sidebar (#wrapper:before) above the navy body background */
+#wrapper:before {
+	background-color: #2ea3e6 !important;
+	z-index: 1 !important;
+}
+
+#wrapper > section {
+	position: relative !important;
+	z-index: 2 !important;
+}
+
+
+
+
+
+
+
+
+
+
+
+/* Fix: Change Body Back to White & Remove Navy Gap Between Sections */
+html,
+body {
+	background-color: #ffffff !important;
+	margin: 0 !important;
+	padding: 0 !important;
+}
+
+#wrapper {
+	background-color: #ffffff !important;
+	margin: 0 !important;
+	padding: 0 !important;
+}
+
+#wrapper:before {
+	z-index: 0 !important;
+	background-color: #2ea3e6 !important;
+}
+
+#wrapper > section {
+	background-color: transparent !important;
+	position: relative !important;
+	z-index: 1 !important;
+}
+
+#wrapper > section > header {
+	background-color: transparent !important;
+}
+
+#wrapper > section > .content {
+	background-color: #ffffff !important;
+}

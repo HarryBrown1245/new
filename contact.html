@@ -5,7 +5,7 @@
 	<title>Book an Engineer | Boiler Bear - Greater London</title>
 	<meta charset="utf-8" />
 	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-	<meta name="description" content="Book a Gas Safe registered heating engineer in Greater London. Call outs from £75 + VAT, combi boiler swaps from £2,000 with 5-year warranty. Call Shak today." />
+	<meta name="description" content="Book a Gas Safe registered heating engineer in Greater London. Call outs from £75, combi boiler swaps from £2,000 with 5-year warranty. Call Shak today." />
 	<link rel="stylesheet" href="assets/css/main.css" />
 </head>
 <body class="is-preload">
@@ -67,61 +67,65 @@
 				<p><strong>Complete the quick form below</strong> and Shak will call or WhatsApp you shortly to confirm your appointment.</p>
 
 				<ul class="alt">
-					<li><strong>Emergency &amp; Standard Call Out:</strong> From £75 + VAT</li>
+					<li><strong>Emergency &amp; Standard Call Out:</strong> From £75</li>
 					<li><strong>Combi Boiler Swap:</strong> From £2,000 (boiler, Powerflush, materials, labour &amp; 5-year warranty)</li>
 					<li><strong>System Powerflushing:</strong> From £400 | <strong>Gas Cooker / Hob Install:</strong> From £120</li>
 				</ul>
 
+				
 				<form id="bookingForm">
-					<!-- Secret Token (must match SECRET_TOKEN in Google Apps Script) -->
 					<input type="hidden" name="token" value="GD_Shak_2026_Secure99" />
-
-					<!-- Invisible Honeypot Trap for Spam Bots -->
 					<div style="display:none;" aria-hidden="true">
-						<label for="website_url">Leave this blank</label>
+						<label for="website_url">Leave blank</label>
 						<input type="text" name="website_url" id="website_url" tabindex="-1" autocomplete="off" />
 					</div>
 
 					<div class="fields">
 						<div class="field half">
 							<label for="name">Full Name *</label>
-							<input type="text" name="name" id="name" placeholder="e.g. John Smith" required />
+							<input type="text" name="name" id="name" placeholder="Your name" required />
 						</div>
 						<div class="field half">
-							<label for="phone">Phone / WhatsApp Number *</label>
-							<input type="tel" name="phone" id="phone" placeholder="e.g. 07983 683789" required />
+							<label for="phone">Phone / WhatsApp *</label>
+							<input type="tel" name="phone" id="phone" placeholder="07983 683789" required />
 						</div>
 						<div class="field half">
-							<label for="postcode">London Postcode *</label>
-							<input type="text" name="postcode" id="postcode" placeholder="e.g. NW9 5FN" required />
+							<label for="postcode">Postcode *</label>
+							<input type="text" name="postcode" id="postcode" placeholder="e.g. LU1 1EW" required />
 						</div>
 						<div class="field half">
 							<label for="service">Service Needed *</label>
-							<select name="service" id="service" required>
-								<option value="">-- Select a Service --</option>
-								<option value="Boiler Repair (Call out from £75 + VAT)">Boiler Repair (Call out from £75 + VAT)</option>
-								<option value="Combi Boiler Swap (From £2,000)">Combi Boiler Swap (From £2,000)</option>
-								<option value="Powerflushing (From £400)">Central Heating Powerflushing (From £400)</option>
-								<option value="Gas Cooker / Hob Install (From £120)">Gas Cooker / Hob Install (From £120)</option>
-								<option value="Annual Boiler Service">Annual Boiler Service</option>
-								<option value="Landlord Gas Safety Certificate (CP12)">Landlord Gas Safety Certificate (CP12)</option>
-								<option value="Other Heating / Plumbing">Other Heating / Plumbing</option>
+							<select name="service" id="service" aria-label="Service Needed" required>
+								<option value="">-- Choose Service --</option>
+								<option value="Boiler Repair (From £75)">Boiler Repair (From £75)</option>
+								<option value="Combi Swap (From £2,000)">Combi Swap (From £2,000)</option>
+								<option value="Annual Boiler Service (From £70)">Annual Boiler Service (From £70)</option>
+								<option value="Landlord CP12 (From £70)">Landlord CP12 (From £70)</option>
+								<option value="Powerflushing (From £400)">Powerflushing (From £400)</option>
+								<option value="Gas Cooker / Hob (From £120)">Gas Cooker / Hob (From £120)</option>
+								<option value="Other Enquiry">Other Enquiry</option>
 							</select>
 						</div>
 						<div class="field">
 							<label for="date">Preferred Day / Time</label>
-							<input type="text" name="date" id="date" placeholder="e.g. Today ASAP, or Tomorrow Morning" />
+							<input type="text" name="date" id="date" placeholder="e.g. Today ASAP" />
 						</div>
 						<div class="field">
-							<label for="details">Boiler Make / Fault Details</label>
-							<textarea name="details" id="details" rows="4" placeholder="Tell us about your boiler or issue..."></textarea>
+							<label for="details">Boiler Make / Issue</label>
+							<textarea name="details" id="details" rows="4" placeholder="Describe your boiler or issue..."></textarea>
 						</div>
 					</div>
+
+					<p style="font-size: 0.9rem; margin-bottom: 1rem;">By submitting this form, you agree that we may contact you regarding your enquiry in accordance with our <a href="privacy.html">Privacy Policy</a>.</p>
 					<ul class="actions">
 						<li><button type="submit" id="submitBtn" class="button primary">Request Callback / Book</button></li>
 					</ul>
-					<p id="formMessage" style="font-weight: 600; margin-top: 1rem;"></p>
+					<p id="formMessage" role="status" style="font-weight: 600; margin-top: 1rem;"></p>
 				</form>
+
+
+
+
 			</div>
 
 			<footer>
@@ -143,8 +147,83 @@
 			</footer>
 		</section>
 
-		<!-- Copyright -->
-		<div class="copyright">&copy; 2026 Boiler Bear. All rights reserved. Greater London.</div>
+
+
+		
+
+			<!-- Full-Width Professional Footer -->
+	<footer class="site-footer" aria-label="Site Footer">
+		<div class="site-footer-inner">
+			<div class="footer-grid">
+				<!-- Column 1: Brand & Bio -->
+				<div class="footer-brand">
+					<img src="images/logo.png" alt="Boiler Bear Limited Logo" width="82" height="82" loading="lazy" />
+					<p>Trusted heating and gas safety specialists. Ex-British Gas &amp; Ex-AO trained engineers providing boiler repairs, servicing, installations, and CP12 certificates across London, Hertfordshire &amp; Bedfordshire.</p>
+					<ul class="footer-social">
+						<li><a href="#" class="icon brands fa-facebook-f" aria-label="Facebook"></a></li>
+						<li><a href="#" class="icon brands fa-instagram" aria-label="Instagram"></a></li>
+						<li><a href="#" target="_blank" rel="noopener" class="icon brands fa-whatsapp wa-link" aria-label="WhatsApp"></a></li>
+					</ul>
+				</div>
+
+				<!-- Column 2: Our Services -->
+				<div class="footer-col">
+					<h3>Our Services</h3>
+					<ul class="footer-links">
+						<li><a href="boiler-repair.html">Boiler Repair (From £75)</a></li>
+						<li><a href="boiler-servicing.html">Boiler Servicing (From £70)</a></li>
+						<li><a href="gas-safety.html">Gas Safety Certificate (From £70)</a></li>
+						<li><a href="boiler-installation.html">Boiler Installation (From £2,000)</a></li>
+						<li><a href="services.html">Powerflushing &amp; Gas Cookers</a></li>
+					</ul>
+				</div>
+
+				<!-- Column 3: Quick Links -->
+				<div class="footer-col">
+					<h3>Quick Links</h3>
+					<ul class="footer-links">
+						<li><a href="index.html">Home</a></li>
+						<li><a href="about.html">About Us</a></li>
+						<li><a href="contact.html">Book a Service</a></li>
+						<li><a href="areas.html">Areas We Cover</a></li>
+						<li><a href="faqs.html">FAQs</a></li>
+						<li><a href="privacy.html">Privacy Policy</a></li>
+					</ul>
+				</div>
+
+				<!-- Column 4: Contact Us -->
+				<div class="footer-col">
+					<h3>Contact Us</h3>
+					<ul class="footer-contact">
+						<li><i class="fas fa-phone" aria-hidden="true"></i> <div><a href="tel:07983683789">07983 683789</a><br><a href="tel:07823772789">07823 772789</a></div></li>
+						<li><i class="fas fa-envelope" aria-hidden="true"></i> <a href="mailto:boiler-bear@outlook.com">boiler-bear@outlook.com</a></li>
+						<li><i class="fas fa-map-marker-alt" aria-hidden="true"></i> <span>152A Dunstable Road, Luton, LU1 1EW<br>Serving London, Herts &amp; Beds</span></li>
+						<li><i class="fas fa-clock" aria-hidden="true"></i> <span>Mon–Sat: 7am – 7pm<br>Emergencies: Call for rapid attendance</span></li>
+					</ul>
+				</div>
+			</div>
+
+			<!-- Areas We Cover Strip -->
+			<div class="footer-areas">
+				<h4>Areas We Cover</h4>
+				<p><strong>North &amp; West London:</strong> Colindale • Hendon • Edgware • Finchley • Barnet • Wembley • Harrow • Ealing • Hounslow &nbsp;|&nbsp; <strong>Hertfordshire:</strong> Watford • Borehamwood • St Albans • Potters Bar &nbsp;|&nbsp; <strong>Bedfordshire:</strong> Luton • Dunstable • Leighton Buzzard • Bedford</p>
+			</div>
+
+			<!-- Bottom Legal & Copyright Bar -->
+			<div class="footer-bottom">
+				<p>&copy; 2026 Boiler Bear Limited. All rights reserved. Registered in England &amp; Wales No. <strong>17545222</strong></p>
+				<div class="footer-bottom-links">
+					<a href="privacy.html">Privacy Policy</a>
+					<a href="contact.html">Book Online</a>
+					<a href="about.html">About Us</a>
+				</div>
+			</div>
+		</div>
+	</footer>
+
+
+
+
 
 	</div>
 	<!-- Sticky Mobile Bottom Call Bar -->
