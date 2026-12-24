@@ -44,7 +44,7 @@
 				<p>Gas Safe Registered • 10+ Years Experience • Greater London</p>
 				<p>Upfront, honest pricing — whether you need an urgent boiler repair today or a full combi upgrade.</p>
 				<ul class="actions">
-					<li><a href="tel:07983683789" class="button primary icon solid fa-phone">Call 07983 683789</a></li>
+					<li><a href="tel:07576437261" class="button primary icon solid fa-phone">Call 07576 437261</a></li>
 					<li><a href="https://wa.me" target="_blank" class="button icon brands fa-whatsapp">WhatsApp</a></li>
 				</ul>
 			</header>
@@ -66,23 +66,54 @@
 					<li class="icon solid fa-award"><strong>5-Year Boiler Warranty</strong><br>Included on our complete combi boiler swap packages.</li>
 				</ul>
 
-				<div class="pricing-cards">
-					<div class="price-card">
-						<span class="badge">Urgent Repairs</span>
-						<h3>Emergency &amp; Standard Call Out</h3>
-						<div class="price">From £75 <span>+ VAT</span></div>
-						<p>Full diagnostic inspection by a Gas Safe engineer. We pinpoint the fault and give you a fixed repair quote before fitting any parts.</p>
-						<a href="tel:07983683789" class="button small">Book Call Out</a>
+				
+
+					<div class="pricing-slider-wrap">
+						<div class="pricing-slider-controls">
+							<span class="slider-hint">Swipe or use arrows to view all packages &rarr;</span>
+							<div class="slider-arrows">
+								<button type="button" class="slider-btn prev-slide" aria-label="Previous Package">&#10094;</button>
+								<button type="button" class="slider-btn next-slide" aria-label="Next Package">&#10095;</button>
+							</div>
+						</div>
+
+						<div class="pricing-grid" id="pricingSlider">
+							<!-- Card 1: Emergency & Standard Call Out -->
+							<div class="price-card">
+								<span class="badge">URGENT REPAIRS</span>
+								<h3>EMERGENCY &amp; STANDARD CALL OUT</h3>
+								<div class="price">From £75</div>
+								<p>Full diagnostic inspection by a Gas Safe engineer. We pinpoint the fault and give you a fixed repair quote before fitting any parts.</p>
+								<ul class="actions">
+									<li><a href="contact.html" class="button">BOOK CALL OUT</a></li>
+								</ul>
+							</div>
+
+							<!-- Card 2: Complete Combi Swap (5-Year Warranty) -->
+							<div class="price-card featured">
+								<span class="badge">MOST POPULAR</span>
+								<h3>COMPLETE COMBI BOILER SWAP</h3>
+								<div class="price">From £2,000 <small>all-in</small></div>
+								<p>Includes new high-efficiency combi boiler, full system Powerflush, all pipework &amp; materials, Gas Safe installation, and a <strong>5-year warranty</strong>.</p>
+								<ul class="actions">
+									<li><a href="contact.html" class="button primary">GET A FREE QUOTE</a></li>
+								</ul>
+							</div>
+
+							<!-- Card 3: Premium Combi Swap (10-Year Warranty) -->
+							<div class="price-card">
+								<span class="badge premium-badge">10-YEAR WARRANTY</span>
+								<h3>PREMIUM COMBI BOILER SWAP</h3>
+								<div class="price">From £2,750 <small>all-in</small></div>
+								<p>Includes flagship high-efficiency combi boiler, full system Powerflush, magnetic filter, all pipework &amp; materials, Gas Safe installation, and a <strong>10-year warranty</strong>.</p>
+								<ul class="actions">
+									<li><a href="contact.html" class="button primary">GET A FREE QUOTE</a></li>
+								</ul>
+							</div>
+						</div>
 					</div>
 
-					<div class="price-card featured">
-						<span class="badge">Most Popular</span>
-						<h3>Complete Combi Boiler Swap</h3>
-						<div class="price">From £2,000 <span>all-in</span></div>
-						<p>Includes new high-efficiency combi boiler, full system Powerflush, all pipework &amp; materials, Gas Safe installation, and a <strong>5-year warranty</strong>.</p>
-						<a href="contact.html" class="button primary small">Get Free Quote</a>
-					</div>
-				</div>
+				
 			</div>
 		</section>
 
@@ -161,7 +192,7 @@
 				<p><strong>Need an engineer today or want a free quote for a new boiler?</strong> Call us directly or message on WhatsApp with a photo of your current boiler for a fast estimate.</p>
 
 				<ul class="actions">
-					<li><a href="tel:07983683789" class="button primary icon solid fa-phone">Call 07983 683789</a></li>
+					<li><a href="tel:07576437261" class="button primary icon solid fa-phone">Call 07576 437261</a></li>
 					<li><a href="https://wa.me" target="_blank" class="button icon brands fa-whatsapp">WhatsApp Photo Quote</a></li>
 					<li><a href="contact.html" class="button">Online Enquiry Form</a></li>
 				</ul>
@@ -219,7 +250,7 @@
 				<div class="footer-col">
 					<h3>Contact Us</h3>
 					<ul class="footer-contact">
-						<li><i class="fas fa-phone" aria-hidden="true"></i> <div><a href="tel:07983683789">07983 683789</a><br><a href="tel:07823772789">07823 772789</a></div></li>
+						<li><i class="fas fa-phone" aria-hidden="true"></i> <div><a href="tel:07576437261">07576 437261</a><br></div></li>
 						<li><i class="fas fa-envelope" aria-hidden="true"></i> <a href="mailto:boiler-bear@outlook.com">boiler-bear@outlook.com</a></li>
 						<li><i class="fas fa-map-marker-alt" aria-hidden="true"></i> <span>152A Dunstable Road, Luton, LU1 1EW<br>Serving London, Herts &amp; Beds</span></li>
 						<li><i class="fas fa-clock" aria-hidden="true"></i> <span>Mon–Sat: 7am – 7pm<br>Emergencies: Call for rapid attendance</span></li>
@@ -260,6 +291,60 @@
 	<script src="assets/js/breakpoints.min.js"></script>
 	<script src="assets/js/util.js"></script>
 	<script src="assets/js/main.js"></script>
+
+
+
+
+
+<!-- 2. Pricing Slider -->
+			<script>
+		const pricingSlider = document.getElementById('pricingSlider');
+		const prevSlideBtn = document.querySelector('.prev-slide');
+		const nextSlideBtn = document.querySelector('.next-slide');
+
+		if (pricingSlider) {
+			let isPaused = false;
+			let direction = 1; // 1 = slowly moving right, -1 = smoothly gliding back to start
+
+			// Pause auto-scroll when user hovers, touches, or interacts
+			pricingSlider.addEventListener('mouseenter', () => { isPaused = true; });
+			pricingSlider.addEventListener('mouseleave', () => { isPaused = false; });
+			pricingSlider.addEventListener('touchstart', () => { isPaused = true; }, { passive: true });
+			pricingSlider.addEventListener('touchend', () => {
+				setTimeout(() => { isPaused = false; }, 2000);
+			});
+
+			// Slow continuous glide (~30px per second)
+			setInterval(() => {
+				if (isPaused) return;
+				const maxScroll = pricingSlider.scrollWidth - pricingSlider.clientWidth;
+				if (maxScroll <= 0) return;
+
+				pricingSlider.scrollLeft += direction * 0.5;
+
+				// Reverse gently when reaching the right or left end
+				if (pricingSlider.scrollLeft >= maxScroll - 1) {
+					direction = -1;
+				} else if (pricingSlider.scrollLeft <= 1) {
+					direction = 1;
+				}
+			}, 16);
+
+			// Manual Left/Right Arrow Controls
+			if (prevSlideBtn && nextSlideBtn) {
+				prevSlideBtn.addEventListener('click', () => {
+					isPaused = true;
+					pricingSlider.scrollBy({ left: -320, behavior: 'smooth' });
+					setTimeout(() => { isPaused = false; }, 3000);
+				});
+				nextSlideBtn.addEventListener('click', () => {
+					isPaused = true;
+					pricingSlider.scrollBy({ left: 320, behavior: 'smooth' });
+					setTimeout(() => { isPaused = false; }, 3000);
+				});
+			}
+		}
+	</script>
 
 </body>
 </html>

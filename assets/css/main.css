@@ -5414,157 +5414,100 @@ body {
 
 
 
+
+
+
+
+
+
+
+
+/* Force #pricingSlider to display all 3 cards side-by-side and scroll horizontally */
+#pricingSlider {
+	display: flex !important;
+	flex-direction: row !important;
+	flex-wrap: nowrap !important;
+	gap: 1.25rem !important;
+	overflow-x: auto !important;
+	overflow-y: hidden !important;
+
+	scroll-snap-type: none !important;
+	scroll-behavior: auto !important;
+
+
+	width: 100% !important;
+	padding-bottom: 1rem;
+	-webkit-overflow-scrolling: touch;
+}
+
+#pricingSlider > .price-card {
+	flex: 0 0 18.5rem !important;
+	width: 18.5rem !important;
+	min-width: 18.5rem !important;
+	max-width: 82vw !important;
+	scroll-snap-align: start;
+	display: flex !important;
+	flex-direction: column !important;
+	justify-content: space-between !important;
+	margin: 0 !important;
+}
+
+
+
+
+
+
+
+/* Add extra breathing room between the hero logo and heading on mobile */
+@media screen and (max-width: 1152px) {
+	#wrapper > section.intro > header img.hero-logo {
+		margin-bottom: 2.25rem !important;
+	}
+
+	#wrapper > section.intro > header h1 {
+		margin-top: 0.5rem !important;
+	}
+}
+
+
+
+
+
+
 /* ==========================================================
-   UPGRADED SPECIAL OFFERS PROMO CARD (High-Conversion Design)
+   EXTRA-LARGE HERO LOGO (FRONT PAGE ONLY)
    Paste at the very bottom of assets/css/main.css
    ========================================================== */
-@keyframes popupSlideIn {
-	from {
-		opacity: 0;
-		transform: translateY(-12px);
-	}
-	to {
-		opacity: 1;
-		transform: translateY(0);
-	}
+body.home-page #wrapper > section.intro > header img.hero-logo {
+	width: 280px !important;
+	height: 280px !important;
+	max-width: 280px !important;
+	padding: 14px !important;
+	margin-bottom: 2rem !important;
 }
 
-.offers-popup {
-	position: fixed;
-	top: 1.25rem;
-	left: 1.25rem;
-	width: 21rem;
-	max-width: calc(100vw - 2.5rem);
-	background: #ffffff;
-	border: 2px solid #d93025;
-	border-radius: 0.85rem;
-	overflow: hidden;
-	box-shadow: 0 14px 34px rgba(7, 29, 58, 0.28);
-	z-index: 10005;
-	text-align: left !important;
-	animation: popupSlideIn 0.35s ease-out;
-}
-
-.offers-popup.hidden {
-	display: none !important;
-}
-
-/* Red Top Banner Header */
-.offers-header {
-	display: flex;
-	align-items: center;
-	justify-content: space-between;
-	background: linear-gradient(135deg, #d93025 0%, #b3241b 100%);
-	padding: 0.65rem 0.9rem;
-}
-
-.offers-badge {
-	color: #ffffff !important;
-	font-size: 0.82rem !important;
-	font-weight: 800 !important;
-	letter-spacing: 0.1em;
-	text-transform: uppercase;
-}
-
-.offers-popup .close-popup {
-	width: 1.75rem !important;
-	height: 1.75rem !important;
-	min-width: 0 !important;
-	padding: 0 !important;
-	line-height: 1.65rem !important;
-	font-size: 1.3rem !important;
-	font-weight: 800 !important;
-	color: #ffffff !important;
-	background: rgba(255, 255, 255, 0.2) !important;
-	border-radius: 50%;
-	box-shadow: none !important;
-	text-align: center;
-	cursor: pointer;
-}
-
-.offers-popup .close-popup:hover {
-	background: #ffffff !important;
-	color: #d93025 !important;
-}
-
-/* Clean Price-Row Body */
-.offers-body {
-	padding: 0.9rem 1rem 1rem 1rem;
-}
-
-.offers-list {
-	list-style: none !important;
-	margin: 0 0 0.9rem 0 !important;
-	padding: 0 !important;
-}
-
-.offers-list li {
-	display: flex;
-	align-items: center;
-	justify-content: space-between;
-	gap: 0.6rem;
-	padding: 0.45rem 0 !important;
-	border-bottom: 1px dashed rgba(11, 44, 89, 0.15);
-	line-height: 1.3 !important;
-}
-
-.offers-list li:last-child {
-	border-bottom: none;
-}
-
-.offers-list .offer-title {
-	color: #071d3a !important;
-	font-size: 0.85rem !important;
-	font-weight: 800 !important;
-}
-
-.offers-list .offer-title small {
-	display: block;
-	color: #d93025 !important;
-	font-size: 0.74rem !important;
-	font-weight: 700 !important;
-}
-
-.offers-list .offer-price {
-	background: rgba(217, 48, 37, 0.1);
-	color: #d93025 !important;
-	font-size: 0.95rem !important;
-	font-weight: 800 !important;
-	padding: 0.25rem 0.55rem;
-	border-radius: 0.4rem;
-	white-space: nowrap;
-}
-
-/* Full-Width Red CTA Button */
-.offers-popup .popup-cta {
-	display: block;
-	width: 100%;
-	text-align: center;
-	background: #d93025;
-	color: #ffffff !important;
-	font-size: 0.78rem !important;
-	font-weight: 800 !important;
-	letter-spacing: 0.1em;
-	text-transform: uppercase;
-	padding: 0.65rem 1rem;
-	border-radius: 0.5rem;
-	border-bottom: none !important;
-	box-shadow: 0 4px 12px rgba(217, 48, 37, 0.3);
-	transition: background 0.2s ease, transform 0.15s ease;
-}
-
-.offers-popup .popup-cta:hover {
-	background: #b3241b;
-	transform: translateY(-1px);
-}
-
-/* Mobile & Tablet: Sit neatly below the top navigation bar */
 @media screen and (max-width: 1152px) {
-	.offers-popup {
-		top: 4.8rem;
-		left: 0.75rem;
-		right: 0.75rem;
-		width: auto;
-		max-width: none;
+	body.home-page #wrapper > section.intro > header img.hero-logo {
+		width: 210px !important;
+		height: 210px !important;
+		max-width: 210px !important;
+		margin-top: 2.75rem !important;
+		margin-bottom: 2.25rem !important;
 	}
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
